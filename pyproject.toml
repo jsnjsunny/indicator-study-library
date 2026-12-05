@@ -1,0 +1,23 @@
+[project]
+name = "indicator-study"
+version = "0.1.0"
+description = "A beginner-friendly study library for a few well-known, publicly documented technical indicators."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["indicator_study*"]
